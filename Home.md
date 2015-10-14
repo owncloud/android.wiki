@@ -14,6 +14,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <d:multistatus xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns" xmlns:oc="http://owncloud.org/ns"><d:response>
 .....
-
-if not, here it´s the issue, you may have to check on the server side whether the webdav interface is correctly set up
 ```
+* if not, here it´s the issue, you may have to check on the server side whether the webdav interface is correctly set up
